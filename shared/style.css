@@ -112,8 +112,9 @@ h1 {
   backdrop-filter: blur(20px) saturate(180%);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
   border-bottom: 1px solid var(--border);
+  border-radius: 100px;
   position: sticky;
-  top: 0;
+  top: 10px;
   z-index: 100;
   margin-bottom: 30px;
 }
@@ -739,10 +740,11 @@ tr:last-child td {
     justify-content: space-around;
     align-items: center;
     position: fixed;
-    bottom: 0;
+    border-radius: 100px;
+    bottom: 10px;
     left: 0;
     right: 0;
-    background: var(--bg-glass);
+    background: var(--bg-card);
     backdrop-filter: blur(20px) saturate(180%);
     -webkit-backdrop-filter: blur(20px) saturate(180%);
     border-top: 1px solid var(--border);
@@ -756,11 +758,11 @@ tr:last-child td {
     align-items: center;
     gap: 3px;
     text-decoration: none;
-    color: var(--text-muted);
+    color: var(--text-main);
     font-size: 0.75rem;
     font-weight: 700;
-    padding: 4px 12px;
-    border-radius: 12px;
+    padding: 8px 16px;
+    border-radius: 100px;
     transition: color 0.2s;
   }
 
